@@ -62,8 +62,8 @@
 
 # 🌟 PROJECT ECOSYSTEM
 
-🧠 ChatFlowG → https://chatflowg.vercel.app  
-🛡️ Cyber-Help → https://cyber-help.vercel.app  
+🧠 ChatFlowG → https://chat.yuktilabs.app  
+🛡️ Cyber-Help → https://cyber.yuktilabs.app  
 📔 My Diary → https://my-diary-jade.vercel.app  
 🚦 YOLO Road Sign Game   
 🗣️ Web Translator   
