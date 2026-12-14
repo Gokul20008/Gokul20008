@@ -1,117 +1,159 @@
-<h1 align="center">Hi 👋, I'm Gokul G</h1>
+<h1 align="center">Gokul G</h1>
 
 <h3 align="center">
-🚀 AI Developer | 🤖 Roboticist | 🔐 Penetration Testing Enthusiast | 🌐 Full Stack Engineer | ☁️ Google Developer
+Founder & CEO at Yukti Labs | Software Engineer
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+Developer;Google+Developer;Cybersecurity+%26+Penetration+Testing;Robotics+%2B+Embedded+Innovation;Building+Real+World+Tech+Products" />
+Artificial Intelligence • Cybersecurity • Robotics • Full Stack Development
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=gokulg&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/gokulg?style=for-the-badge" />
-<img src="https://img.shields.io/github/stars/gokulg?style=for-the-badge&color=yellow" />
-</p>
-
----
-
-# 🧠 ABOUT ME
-
-💡 Developer focused on **Artificial Intelligence Systems, Robotics Automation & Cybersecurity Platforms**  
-☁️ Active **Google Developer ecosystem contributor and learner**  
-⚡ Building **Realtime Web Applications, Computer Vision Systems & Embedded AI Projects**  
-🛡️ Passionate about **Ethical Hacking, Penetration Testing & Security Awareness Platforms**  
-🚀 Love transforming **complex ideas into scalable digital products**
-
----
-
-# ⚡ SKILLS & TECHNOLOGIES
-
-## 👨‍💻 Programming
-![Python](https://img.shields.io/badge/Python-Expert-3776AB?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-Advanced-F7DF1E?style=for-the-badge&logo=javascript)
-![C](https://img.shields.io/badge/C-Advanced-00599C?style=for-the-badge)
-![C++](https://img.shields.io/badge/C++-Advanced-00599C?style=for-the-badge)
-
-## 🌐 Full Stack Development
-![HTML](https://img.shields.io/badge/HTML5-Pro-E34F26?style=for-the-badge)
-![CSS](https://img.shields.io/badge/CSS3-Pro-1572B6?style=for-the-badge)
-![Node](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge)
-![Express](https://img.shields.io/badge/Express.js-API-black?style=for-the-badge)
-![WebSockets](https://img.shields.io/badge/WebSockets-Realtime-orange?style=for-the-badge)
-![REST](https://img.shields.io/badge/REST-Architecture-red?style=for-the-badge)
-
-## 🤖 Artificial Intelligence / Computer Vision
-![TensorFlow](https://img.shields.io/badge/TensorFlow-AI-FF6F00?style=for-the-badge)
-![YOLO](https://img.shields.io/badge/YOLO-Detection-FF5733?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-Vision-blue?style=for-the-badge)
-
-## 🔐 Cybersecurity & Penetration Testing
-![PenTesting](https://img.shields.io/badge/Penetration_Testing-Active-green?style=for-the-badge)
-![EthicalHacking](https://img.shields.io/badge/Ethical_Hacking-Labs-darkgreen?style=for-the-badge)
-![Networking](https://img.shields.io/badge/Networking-Security-purple?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-Kali-black?style=for-the-badge)
-
-## 🤖 Robotics / IoT
-![Arduino](https://img.shields.io/badge/Arduino-Embedded-00979D?style=for-the-badge)
-![RaspberryPi](https://img.shields.io/badge/RaspberryPi-IoT-C51A4A?style=for-the-badge)
-![Sensors](https://img.shields.io/badge/Sensors-Integration-grey?style=for-the-badge)
-
----
-
-# 🌟 PROJECT ECOSYSTEM
-
-🧠 ChatFlowG → https://chat.yuktilabs.app  
-🛡️ Cyber-Help → https://cyber.yuktilabs.app  
-📔 My Diary → https://my-diary-jade.vercel.app  
-🚦 YOLO Road Sign Game   
-🗣️ Web Translator   
-🤖 AI Voice Robot 
-
----
-
-# 📊 GITHUB ANALYTICS
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=gokulg&show_icons=true&theme=tokyonight" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokulg&layout=compact&theme=tokyonight" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1500&color=00C9C8&center=true&vCenter=true&width=700&lines=Founder+%26+CEO+at+Yukti+Labs;AI+%26+Computer+Vision+Developer;Robotics+%26+Embedded+Systems+Engineer;Cybersecurity+Enthusiast;Building+Intelligent+Technology+Solutions" alt="Professional roles" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gokulg&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=gokulg&theme=radical&row=1&column=6" />
-</p>
-
----
-
-# 🌍 CONNECT WITH ME
-
-<p align="center">
-
-<a href="https://linkedin.com/in/gokul20082025">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="https://twitter.com/gokul20082025">
-<img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=twitter" />
-</a>
-
-<a href="https://instagram.com/gokul20082025">
-<img src="https://img.shields.io/badge/Instagram-Follow-pink?style=for-the-badge&logo=instagram" />
-</a>
-
-<a href="https://www.facebook.com/gokul20008/">
-<img src="https://img.shields.io/badge/Facebook-Profile-1877F2?style=for-the-badge&logo=facebook" />
-</a>
-
+  <a href="https://yuktilabs.app">
+    <img src="https://img.shields.io/badge/Yukti_Labs-00B8B8?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/gokul20082025">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:info@yuktilabs.app">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-# ⚡ PERSONAL PHILOSOPHY
+## About Me
 
-> Building intelligent systems • Securing digital futures • Engineering impactful innovation.
+I'm Gokul G, a software engineer, AI developer, and founder of
+[Yukti Labs](https://yuktilabs.app), a technology company focused
+on developing custom intelligent solutions for businesses and individuals.
+
+My work spans artificial intelligence, cybersecurity, robotics,
+embedded systems, and full stack development. I enjoy combining
+software and hardware to solve real-world problems and build
+practical, scalable products.
+
+- Founder & CEO at Yukti Labs
+- Developing AI-powered applications and business automation systems
+- Building SaaS platforms, ERP solutions, and real-time applications
+- Exploring computer vision, robotics, and embedded intelligence
+- Interested in ethical hacking, application security, and network security
+- Active learner in the Google Developer ecosystem
+- Based in Kerala, India
+
+---
+
+## Technical Expertise
+
+| Domain | Technologies & Skills |
+|---|---|
+| Programming | Python, JavaScript, C, C++ |
+| Frontend | HTML5, CSS3, JavaScript, React |
+| Backend | Node.js, Express.js, Flask, REST APIs, WebSockets |
+| Artificial Intelligence | TensorFlow, OpenCV, YOLO, Computer Vision |
+| Cybersecurity | Ethical Hacking, Penetration Testing, Network Security, Linux |
+| Robotics & IoT | Arduino, ESP32, Raspberry Pi, Sensor Integration |
+| Databases | PostgreSQL, Supabase |
+| Cloud & Deployment | Vercel, Cloudflare |
+| Development Tools | Git, GitHub, VS Code, Android Studio |
+
+---
+
+## Technology Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,c,cpp,html,css,react,nodejs,express,flask&perline=10" alt="Programming and web development" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv,arduino,raspberrypi,linux,kali,postgres,supabase,git,github&perline=10" alt="AI, hardware and development tools" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,vercel,cloudflare&perline=10" alt="Development and deployment" />
+</p>
+
+---
+
+## Yukti Labs
+
+**Custom Intelligent Solutions**
+
+At Yukti Labs, we develop technology solutions tailored to
+real-world business requirements.
+
+Our areas of focus include:
+
+- Artificial Intelligence & Business Automation
+- Custom Software & SaaS Development
+- Web & Mobile Application Development
+- ERP, Billing & Inventory Management Systems
+- Cybersecurity & Security Awareness
+- Robotics & IoT Solutions
+
+**Website:** [yuktilabs.app](https://yuktilabs.app)  
+**Business Enquiries:** [info@yuktilabs.app](mailto:info@yuktilabs.app)
+
+---
+
+## Featured Projects
+
+| Project | Description |
+|---|---|
+| [Yukti Labs](https://yuktilabs.app) | Technology services and custom software solutions |
+| [ChatFlowG](https://chat.yuktilabs.app) | Real-time messaging and communication platform |
+| [Cyber-Help](https://cyber.yuktilabs.app) | Cybersecurity awareness and assistance platform |
+| [My Diary](https://my-diary-jade.vercel.app) | Personal digital journaling application |
+| Green Thumb | IoT-based smart farming and environmental monitoring system |
+| YOLO Road Sign Game | Computer vision-based interactive learning game |
+| AI Voice Robot | Voice-enabled robotic assistant |
+| Web Translator | Multilingual web-based translation application |
+
+---
+
+## GitHub Analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gokulg&show_icons=true&theme=github_dark&hide_border=true&title_color=00C9C8&icon_color=00C9C8&bg_color=0D1117" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokulg&layout=compact&theme=github_dark&hide_border=true&title_color=00C9C8&bg_color=0D1117" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=gokulg&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00C9C8&fire=00C9C8&currStreakLabel=00C9C8" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## Connect With Me
+
+I'm open to professional collaborations, innovative projects,
+technology partnerships, and business opportunities.
+
+<p align="center">
+  <a href="https://linkedin.com/in/gokul20082025">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://x.com/gokul20082025">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/gokul20082025">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:info@yuktilabs.app">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Building intelligent systems that solve real-world problems.</i>
+</p>
+
+<p align="center">
+  <strong>Gokul G • Founder & CEO, Yukti Labs</strong>
+</p>
