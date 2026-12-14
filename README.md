@@ -1,13 +1,12 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:003B46,100:00C9C8&height=220&section=header&text=Gokul%20G&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Founder%20%26%20CEO%20of%20Yukti%20Labs&descAlignY=60&descSize=20&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:07111F,50:003B46,100:00C9C8&amp;height=220&amp;section=header&amp;text=Gokul%20G&amp;fontSize=65&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Founder%20and%20CEO%20of%20Yukti%20Labs&amp;descAlignY=60&amp;descSize=20&amp;animation=fadeIn" alt="Gokul G" />
 
 <h3 align="center">
 Software Engineer | AI Developer | Roboticist | Cybersecurity Enthusiast
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=00C9C8&center=true&vCenter=true&width=800&lines=Building+Intelligent+Technology+Solutions;Artificial+Intelligence+%26+Computer+Vision;Full+Stack+%26+SaaS+Development;Robotics+%26+Embedded+Systems;Cybersecurity+%26+Ethical+Hacking;Turning+Ideas+into+Real-World+Products" alt="Professional Interests" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1200&amp;color=00C9C8&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Building+Intelligent+Technology+Solutions;Artificial+Intelligence+and+Computer+Vision;Full+Stack+and+SaaS+Development;Robotics+and+Embedded+Systems;Cybersecurity+and+Ethical+Hacking;Turning+Ideas+into+Real-World+Products" alt="Professional Interests" />
 </p>
-
 <p align="center">
   <a href="https://yuktilabs.app">
     <img src="https://img.shields.io/badge/Yukti_Labs-00A6A6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Yukti Labs" />
